@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "title": "Comic trend loop",
+    "description": "Daily loop for game and comic fan art: scans Bilibili, Douyin, YouTube, Xiaohongshu and web trends, writes a beat sheet and prompts with Ollama, draws panels through ComfyUI or your installed DSH drawing tools, cuts a vertical short video with ffmpeg or your editor, and writes platform copy plus drafts or publishes with gated adapters. Configure endpoints and tools in cordis.patch.yml or with the comic_loop_configure tool. Runs daily at schedule.time; publishing stays in draft mode until allowAutoPublish is enabled.",
+    "detail": "docs/DETAIL.md"
+  },
+  "status": {
+    "title": "Comic trend loop",
+    "idle": "Idle",
+    "running": "Running",
+    "failed": "Needs setup",
+    "next": "Next run",
+    "last": "Last run",
+    "runNow": "Run now"
+  }
+}
