@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "title": "漫画热点自动循环",
+    "description": "每日游戏/漫画热点闭环：扫描 B站、抖音、YouTube、小红书与网页热点，用 Ollama 生成分镜脚本与绘图提示词，调用 ComfyUI 或已安装的 DSH 绘图工具出图，用 ffmpeg 或本机剪辑软件剪成竖屏短视频并生成各平台文案，最后按配置存草稿或发布。在 cordis.patch.yml 或通过 comic_loop_configure 配置地址与插件工具名；默认每天按 schedule.time 运行且仅生成草稿，开启 allowAutoPublish 后才允许自动发布。",
+    "detail": "docs/DETAIL.zh.md"
+  },
+  "status": {
+    "title": "漫画热点自动循环",
+    "idle": "空闲",
+    "running": "运行中",
+    "failed": "待修复",
+    "next": "下次运行",
+    "last": "上次运行",
+    "runNow": "立即运行"
+  }
+}
