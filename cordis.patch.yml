@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-comic-trend-loop
+      name: '@local/dsh-comic-trend-loop'
+      config: {}
